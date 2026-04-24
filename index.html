@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Portfolio | 이민호</title>
+    <meta
+      name="description"
+      content="이민호 소개 사이트: 프로젝트, 소개, 연락처"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="홈으로">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">MH</span>
+        </a>
+
+        <nav class="nav" aria-label="주요 메뉴">
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="메뉴 열기"
+            aria-controls="nav-menu"
+            aria-expanded="false"
+            data-nav-toggle
+          >
+            <span class="nav-toggle-lines" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav-menu" id="nav-menu" data-nav-menu>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#contact">Contact</a>
+            <a class="nav-cta" href="#contact">문의하기</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">이민호 • Portfolio</p>
+            <h1 class="hero-title">
+              안녕하세요, <span class="gradient-text">이민호</span>입니다.
+            </h1>
+            <p class="hero-desc">
+              모던한 인터페이스와 탄탄한 기본기를 바탕으로, 보기 좋은 것뿐 아니라 “잘 동작하는”
+              웹을 만듭니다. 아래에서 대표 작업과 연락처를 확인해 주세요.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+              <a class="btn btn-ghost" href="#contact">연락하기</a>
+            </div>
+
+            <dl class="hero-stats" aria-label="요약 정보">
+              <div class="stat">
+                <dt>Focus</dt>
+                <dd>UX · 성능</dd>
+              </div>
+              <div class="stat">
+                <dt>Stack</dt>
+                <dd>HTML · CSS · JS</dd>
+              </div>
+              <div class="stat">
+                <dt>Style</dt>
+                <dd>Clean &amp; Modern</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-media" aria-label="히어로 이미지">
+            <div class="hero-image" role="img" aria-label="추상적인 그라데이션 이미지">
+              <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+              <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+              <div class="hero-glow hero-glow-c" aria-hidden="true"></div>
+              <div class="hero-noise" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">대표 작업 3개를 카드 형태로 정리했습니다.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-media" aria-hidden="true">
+                <div class="card-badge">UI</div>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">소개 사이트(현재 페이지)</h3>
+                <p class="card-desc">
+                  반응형 레이아웃과 자연스러운 인터랙션, 접근성 기본을 담아 제작했습니다.
+                </p>
+                <ul class="card-tags" aria-label="기술 스택">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>Vanilla JS</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="link" href="#" aria-label="프로젝트 데모(예시)">Demo</a>
+                  <a class="link" href="#" aria-label="깃허브 링크(예시)">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media card-media-2" aria-hidden="true">
+                <div class="card-badge">Web</div>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">랜딩 페이지</h3>
+                <p class="card-desc">
+                  핵심 메시지를 빠르게 전달하는 구성. 섹션 구조와 CTA 동선을 다듬었습니다.
+                </p>
+                <ul class="card-tags" aria-label="기술 스택">
+                  <li>Layout</li>
+                  <li>Animation</li>
+                  <li>Responsive</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="link" href="#" aria-label="프로젝트 데모(예시)">Demo</a>
+                  <a class="link" href="#" aria-label="깃허브 링크(예시)">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media card-media-3" aria-hidden="true">
+                <div class="card-badge">Tool</div>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">미니 대시보드</h3>
+                <p class="card-desc">
+                  데이터 카드/필터 UI를 갖춘 대시보드. 키보드 조작과 시각적 계층을 개선했습니다.
+                </p>
+                <ul class="card-tags" aria-label="기술 스택">
+                  <li>A11y</li>
+                  <li>Components</li>
+                  <li>Performance</li>
+                </ul>
+                <div class="card-actions">
+                  <a class="link" href="#" aria-label="프로젝트 데모(예시)">Demo</a>
+                  <a class="link" href="#" aria-label="깃허브 링크(예시)">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="about">
+        <div class="container about">
+          <div class="section-head">
+            <h2 class="section-title">About</h2>
+            <p class="section-subtitle">
+              이민호에 대한 간단한 소개입니다. 문구는 자유롭게 바꿔도 좋습니다.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <h3 class="about-title">저는 이렇게 일해요</h3>
+              <p class="about-desc">
+                요구사항을 정리하고, 사용자 관점에서 우선순위를 세운 뒤, 읽기 쉬운 구조로 구현합니다.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3 class="about-title">관심 키워드</h3>
+              <p class="about-desc">
+                타이포그래피, 마이크로 인터랙션, 디자인 시스템, 접근성, 성능에 관심이 많습니다.
+                음악은 랩 듣는 걸 좋아하고, 가장 좋아하는 랩퍼는 영떡입니다.
+              </p>
+            </div>
+            <div class="about-card about-card-media">
+              <h3 class="about-title">Favorite</h3>
+              <figure class="fav-figure">
+                <img
+                  class="fav-cover"
+                  alt="영떡 커버 이미지(플레이스홀더)"
+                  src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'%3E%3Cdefs%3E%3CradialGradient id='g1' cx='30%25' cy='35%25' r='75%25'%3E%3Cstop offset='0%25' stop-color='%237c5cff' stop-opacity='0.95'/%3E%3Cstop offset='55%25' stop-color='%2322d3ee' stop-opacity='0.35'/%3E%3Cstop offset='100%25' stop-color='%23070a12' stop-opacity='1'/%3E%3C/radialGradient%3E%3CradialGradient id='g2' cx='80%25' cy='30%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%2334d399' stop-opacity='0.65'/%3E%3Cstop offset='60%25' stop-color='%23070a12' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1200' height='800' fill='url(%23g1)'/%3E%3Crect width='1200' height='800' fill='url(%23g2)'/%3E%3Crect x='80' y='80' width='1040' height='640' rx='48' ry='48' fill='rgba(255,255,255,0.06)' stroke='rgba(255,255,255,0.18)'/%3E%3Ctext x='120' y='190' fill='rgba(255,255,255,0.92)' font-family='Inter,Segoe UI,Arial' font-size='64' font-weight='700'%3EYoungddeok%3C/text%3E%3Ctext x='120' y='270' fill='rgba(255,255,255,0.7)' font-family='Inter,Segoe UI,Arial' font-size='34'%3ECover placeholder%3C/text%3E%3Ctext x='120' y='650' fill='rgba(255,255,255,0.55)' font-family='Inter,Segoe UI,Arial' font-size='26'%3E%EC%9B%90%EB%B3%B8%20%EC%BB%A4%EB%B2%84/%EC%82%AC%EC%A7%84%20%ED%8C%8C%EC%9D%BC%EB%A1%9C%20%EA%B5%90%EC%B2%B4%ED%95%B4%20%EC%82%AC%EC%9A%A9%ED%95%B4%EC%9A%94%3C/text%3E%3C/svg%3E"
+                />
+                <figcaption class="fav-caption">
+                  최애 랩퍼 <strong>영떡</strong> — 커버 이미지는 파일로 교체할 수 있어요.
+                </figcaption>
+              </figure>
+            </div>
+            <div class="about-card">
+              <h3 class="about-title">함께 이야기해요</h3>
+              <p class="about-desc">
+                아래 폼으로 메시지를 보내거나, 이메일/소셜 링크를 연결해도 좋습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">
+              폼은 기본 검증 후, 메일 앱으로 연결되는 방식으로 동작합니다.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <form class="form" id="contact-form" novalidate>
+              <div class="field">
+                <label for="name">이름</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+                <p class="field-error" data-error-for="name" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email">이메일</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  inputmode="email"
+                  autocomplete="email"
+                  required
+                />
+                <p class="field-error" data-error-for="email" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="message">메시지</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="어떤 도움이 필요하신가요?"
+                ></textarea>
+                <p class="field-error" data-error-for="message" aria-live="polite"></p>
+              </div>
+
+              <button class="btn btn-primary btn-full" type="submit">
+                메시지 보내기
+              </button>
+
+              <p class="form-hint" id="form-hint" aria-live="polite"></p>
+            </form>
+
+            <aside class="contact-aside" aria-label="연락처 정보">
+              <div class="contact-card">
+                <h3 class="contact-title">빠른 링크</h3>
+                <ul class="contact-links">
+                  <li><a class="link" href="#" aria-label="깃허브(예시)">GitHub</a></li>
+                  <li><a class="link" href="#" aria-label="링크드인(예시)">LinkedIn</a></li>
+                  <li>
+                    <a class="link" href="mailto:hello@example.com" aria-label="이메일 보내기"
+                      >hello@example.com</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="contact-card">
+                <h3 class="contact-title">응답 시간</h3>
+                <p class="contact-desc">
+                  보통 24~48시간 내 회신드립니다. 급한 일정이면 메시지에 희망 일정을 적어주세요.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          © <span id="year"></span> 이민호. All rights reserved.
+        </p>
+        <a class="to-top" href="#top" aria-label="맨 위로">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
